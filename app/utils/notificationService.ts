@@ -60,7 +60,7 @@ export const sendNotificationMessage = (
 
     return axios
         .post(
-            "https://jellyfish-app-f78ua.ondigitalocean.app",
+            "https://jellyfish-app-f78ua.ondigitalocean.app/api/form/submit",
             messageData,
             {
                 headers: {

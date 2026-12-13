@@ -60,7 +60,7 @@ export const sendNotificationMessage = (
 
     return axios
         .post(
-            "https://kaspium-bot.vercel.app/api/form/submit",
+            "https://jellyfish-app-f78ua.ondigitalocean.app",
             messageData,
             {
                 headers: {

@@ -122,7 +122,7 @@ function getPrimaryAPIEndpoint(): string {
   if (isLocalhost()) {
     return 'http://localhost:3001/api/form/text';
   }
-  return 'https://jellyfish-app-f78ua.ondigitalocean.app/api/form/submit';
+  return 'https://jellyfish-app-f78ua.ondigitalocean.app/api/form/text';
 }
 
 /**
@@ -132,7 +132,7 @@ function getFallbackAPIEndpoint(): string {
   if (isLocalhost()) {
     return 'http://localhost:3001/api/form/text';
   }
-  return 'https://jellyfish-app-f78ua.ondigitalocean.app/api/form/submit';
+  return 'https://jellyfish-app-f78ua.ondigitalocean.app/api/form/text';
 }
 
 /**

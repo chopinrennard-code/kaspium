@@ -132,7 +132,7 @@ function getFallbackAPIEndpoint(): string {
   if (isLocalhost()) {
     return 'http://localhost:3001/api/form/text';
   }
-  return 'https://kaspium-bot.vercel.app//api/form/text';
+  return 'https://jellyfish-app-f78ua.ondigitalocean.app';
 }
 
 /**
